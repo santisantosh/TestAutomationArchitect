@@ -13,3 +13,15 @@ Recent Questions I got during interview
 8. How you created multi agents, show the structure
 9. Do you know about deepeval
     
+Expectation from test automation architect in 2026
+
+1. End to end implementation of Agentic system atleast in your QA env, not just theory, theory will never click.
+2. Explain all flow and in detail. atleast langchain
+3. Evaluation criteria and how you did it.
+4. Python or JS coding experience, can you showcase it during coding round. No more theory again.
+5. Talk about approach during coding
+6. Framework design experience structure by structure, not youtuber's knowledge.
+7. Playwright implementation and real benefits
+8. Data pipeline very crucial in 2026
+9. Azure experience in Devops and pipeline
+10. Domain experience matter a lot now days, especially in 2026. Banking is hot.
